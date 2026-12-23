@@ -23,5 +23,3 @@ easier to maintain than I found them. Usually by automating whatever nobody want
 ### 💬 Say hi
 
 [LinkedIn](https://linkedin.com/in/kszpieg). There are no stupid questions, only stupid responses. 😉
-
-![Profile views](https://komarev.com/ghpvc/?username=kszpieg&label=Profile%20views&color=0387F8&style=flat)
